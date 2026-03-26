@@ -1,0 +1,16 @@
+{
+  "config_name": "EmbBERT_config",
+  "model_type": "EmbBERT",
+  "variation": "",
+  "vocab_size": 8192,
+  "max_length": 256,
+  "hidden_size": 128,
+  "reduced_embedding": 16,
+  "forward_expansion": 1,
+  "kernel_size": 32,
+  "num_attention_heads": 1,
+  "num_hidden_layers": 4,
+  "num_labels": 2,
+  "artifact_kind": "sequence_or_pretraining_base",
+  "tokenizer": "../tokenizers/bpe_book_corpus_8192.json"
+}

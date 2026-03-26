@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor settings
+.idea/
+.vscode/
+
+# Test and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+
+# Local results and temporary trainer artifacts
+results/checkpoint*/
+results/**/checkpoint*/
+results/**/tmp/
+results/**/*.txt
+
+# Local datasets and tokenizers created while experimenting
+datasets/*
+!datasets/embbert_semantic_search_benchmark.json
+!datasets/cyberbullying_tweets.csv
+
+tokenizers/*
+!tokenizers/bpe_book_corpus_*

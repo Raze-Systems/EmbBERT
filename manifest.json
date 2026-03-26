@@ -1,0 +1,28 @@
+{
+  "bundle_name": "EmbBERT",
+  "default_checkpoint": "checkpoint-616000",
+  "tokenizers": [
+    {
+      "path": "tokenizers/bpe_book_corpus_8192.json",
+      "vocab_size": 8192,
+      "max_length": 256,
+      "usage": "Shared tokenizer for the simplified EmbBERT bundle."
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "checkpoint-616000",
+      "kind": "pretraining",
+      "model_type": "EmbBERT",
+      "variation": "",
+      "path": "checkpoints/pretraining/checkpoint-616000",
+      "weights": "checkpoints/pretraining/checkpoint-616000/model.safetensors",
+      "config": "checkpoints/pretraining/checkpoint-616000/config.json",
+      "tokenizer": "tokenizers/bpe_book_corpus_8192.json",
+      "size_mib": 5.401,
+      "matched_config": "EmbBERT_config",
+      "expected_size_mib": 5.395,
+      "confidence": "high"
+    }
+  ]
+}

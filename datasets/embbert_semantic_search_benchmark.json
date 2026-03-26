@@ -1,0 +1,89 @@
+{
+  "documents": [
+    {
+      "id": "pet_cat",
+      "text": "Cats are quiet indoor pets that often nap on sofas and window perches."
+    },
+    {
+      "id": "pet_dog",
+      "text": "Dogs are active companion animals that enjoy walks, games, and human attention."
+    },
+    {
+      "id": "pet_kitten",
+      "text": "A sleepy kitten curled up on the couch spent the afternoon resting near the window."
+    },
+    {
+      "id": "code_perf",
+      "text": "Python services can run faster after profiling bottlenecks and removing unnecessary allocations."
+    },
+    {
+      "id": "code_backend",
+      "text": "Backend engineers improve throughput by batching database calls and reducing repeated work."
+    },
+    {
+      "id": "code_refactor",
+      "text": "Refactoring a slow script can lower latency and increase processing speed."
+    },
+    {
+      "id": "space_astronomy",
+      "text": "Astronomers study stars, planets, and distant galaxies with telescopes and scientific instruments."
+    },
+    {
+      "id": "space_probe",
+      "text": "Space probes collect measurements from planets, moons, and other bodies in the solar system."
+    },
+    {
+      "id": "space_rocket",
+      "text": "Rocket missions gather data about orbits, atmospheres, and planetary surfaces."
+    },
+    {
+      "id": "food_mediterranean",
+      "text": "Mediterranean meals often use olive oil, tomatoes, herbs, bread, and fresh vegetables."
+    },
+    {
+      "id": "travel_hiking",
+      "text": "Mountain hiking trails offer steep climbs, cold air, and wide scenic views."
+    },
+    {
+      "id": "travel_trains",
+      "text": "Regional train networks connect cities through stations, schedules, and public transit lines."
+    }
+  ],
+  "queries": [
+    {
+      "id": "q_pets_indoor",
+      "text": "indoor pets resting on the couch",
+      "relevant_ids": ["pet_cat", "pet_kitten"]
+    },
+    {
+      "id": "q_dogs",
+      "text": "animals that like walks and playing with people",
+      "relevant_ids": ["pet_dog"]
+    },
+    {
+      "id": "q_code_speed",
+      "text": "making a Python backend faster",
+      "relevant_ids": ["code_perf", "code_backend", "code_refactor"]
+    },
+    {
+      "id": "q_space_planets",
+      "text": "missions exploring planets and collecting scientific data",
+      "relevant_ids": ["space_probe", "space_rocket", "space_astronomy"]
+    },
+    {
+      "id": "q_food",
+      "text": "cooking with olive oil tomatoes and herbs",
+      "relevant_ids": ["food_mediterranean"]
+    },
+    {
+      "id": "q_trains",
+      "text": "city transportation by rail and stations",
+      "relevant_ids": ["travel_trains"]
+    },
+    {
+      "id": "q_hiking",
+      "text": "walking on mountain trails with scenic views",
+      "relevant_ids": ["travel_hiking"]
+    }
+  ]
+}

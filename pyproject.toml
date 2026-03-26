@@ -1,0 +1,37 @@
+[project]
+name = "embbert-bundle"
+version = "0.1.0"
+description = "Standalone EmbBERT bundle with checkpoint-616000 and runnable training scripts"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "datasets==2.20.0",
+    "scikit-learn==1.5.0",
+    "torchvision>=0.23.0,<0.24.0",
+    "bitsandbytes>=0.47.0,<0.48.0",
+    "transformers>=4.56.0,<5.0.0",
+    "torch>=2.8.0,<3.0.0",
+    "tokenizers>=0.22.0,<0.23.0",
+    "peft>=0.17.1,<0.18.0",
+    "accelerate>=1.10.1,<2.0.0",
+    "scalene>=1.5.54,<2.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.17.1,<2.0.0",
+    "ruff>=0.12.11,<0.13.0",
+    "black>=25.1.0,<26.0.0",
+    "pytest>=8.4.1,<9.0.0",
+]
+
+[tool.ruff]
+# hard limit, error here
+line-length = 120
+
+[tool.black]
+# soft limit, wrap just before 100 chars
+line-length = 98
+
+[tool.uv]
+package = false
